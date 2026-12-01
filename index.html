@@ -1,909 +1,357 @@
-<!DOCTYPE html>
-<html lang="es" itemscope itemtype="https://schema.org/Organization">
+<!doctype html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <title>VASECOM - Transformación Digital y E-commerce para Latinoamérica | Mentorías y Automatización</title>
-    <meta name="description" content="VASECOM: Líderes en transformación digital y e-commerce en Latinoamérica. Mentorías personalizadas, automatización de negocios y desarrollo full-stack. Fundado por Sebastian Ayala y Valentina Rios. ¡Escala tu negocio digital hoy!">
-    <meta name="keywords" content="transformación digital, e-commerce, mentorías, automatización, negocios digitales, WhatsApp Business, Shopify, desarrollo web, full stack, Latinoamérica, Colombia, emprendimiento, escalabilidad, ROI, Sebastian Ayala, Valentina Rios">
-    <meta name="author" content="VASECOM - Sebastian Ayala & Valentina Rios">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="language" content="Spanish">
-    <meta name="geo.region" content="CO">
-    <meta name="geo.country" content="Colombia">
-    <meta name="geo.placename" content="Colombia">
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://vasecom.vercel.app/">
-    <meta property="og:title" content="VASECOM - Transformación Digital y E-commerce para Latinoamérica">
-    <meta property="og:description" content="Líderes en transformación digital. Mentorías personalizadas, automatización y desarrollo full-stack para escalar tu negocio en Latinoamérica. +300% ROI garantizado.">
-    <meta property="og:image" content="https://vasecom.vercel.app/grupo.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:site_name" content="VASECOM">
-    <meta property="og:locale" content="es_ES">
-    <meta property="og:locale:alternate" content="es_CO">
-    <meta property="og:locale:alternate" content="es_MX">
-    <meta property="og:locale:alternate" content="es_AR">
-    <meta property="og:locale:alternate" content="pt_BR">
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://vasecom.vercel.app/">
-    <meta property="twitter:title" content="VASECOM - Transformación Digital y E-commerce para Latinoamérica">
-    <meta property="twitter:description" content="Líderes en transformación digital. Mentorías personalizadas, automatización y desarrollo full-stack para escalar tu negocio en Latinoamérica.">
-    <meta property="twitter:image" content="https://vasecom.vercel.app/grupo.jpg">
-    <meta property="twitter:creator" content="@vasecom_digital">
-    <meta property="twitter:site" content="@vasecom_digital">
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://vasecom.vercel.app/">
-    
-    <!-- Hreflang for International SEO -->
-    <link rel="alternate" hreflang="es" href="https://vasecom.vercel.app/">
-    <link rel="alternate" hreflang="es-co" href="https://vasecom.vercel.app/co/">
-    <link rel="alternate" hreflang="es-mx" href="https://vasecom.vercel.app/mx/">
-    <link rel="alternate" hreflang="es-ar" href="https://vasecom.vercel.app/ar/">
-    <link rel="alternate" hreflang="pt-br" href="https://vasecom.vercel.app/br/">
-    <link rel="alternate" hreflang="x-default" href="https://vasecom.vercel.app/">
-    
-    <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "VASECOM",
-      "alternateName": "VASECOM Digital",
-      "url": "https://vasecom.vercel.app",
-      "logo": "https://vasecom.vercel.app/NUEVO LOGO.png",
-      "description": "Empresa líder en transformación digital y e-commerce en Latinoamérica. Especializada en mentorías, automatización y desarrollo full-stack.",
-      "foundingDate": "2023",
-      "founders": [
-        {
-          "@type": "Person",
-          "name": "Sebastian Ayala",
-          "jobTitle": "CEO & Full Stack Developer",
-          "url": "https://wa.me/573107736703"
-        },
-        {
-          "@type": "Person", 
-          "name": "Valentina Rios",
-          "jobTitle": "Directora Financiera & Co-fundadora",
-          "url": "https://wa.me/573123168888"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "Colombia",
-        "addressRegion": "Latinoamérica"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+57-310-773-6703",
-          "contactType": "customer service",
-          "availableLanguage": ["Spanish", "Portuguese"]
-        }
-      ],
-      "sameAs": [
-        "https://instagram.com/vasecom.digital",
-        "https://wa.me/573107736703"
-      ],
-      "offers": {
-        "@type": "Service",
-        "name": "Transformación Digital y E-commerce",
-        "description": "Mentorías personalizadas, automatización de negocios y desarrollo full-stack",
-        "provider": {
-          "@type": "Organization",
-          "name": "VASECOM"
-        }
-      }
-    }
-    </script>
-    
-    <!-- Performance and Preload -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://wa.me">
-    <link rel="preconnect" href="https://calendly.com">
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="NUEVO LOGO.png">
-    <link rel="apple-touch-icon" href="NUEVO LOGO.png">
-    
-    <!-- Styles -->
-    <link rel="stylesheet" href="styles.css">
-    
-    <!-- Google Analytics / Tag Manager (Placeholder) -->
-    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script> -->
-    <!-- Calendly integration - No API keys needed! -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="VASECOM es la comunidad de dropshipping y crecimiento digital donde emprendedores aprenden, automatizan y venden más. Únete al grupo y accede a las plataformas oficiales.">
+<meta property="og:title" content="VASECOM — Comunidad de Dropshipping y Crecimiento Digital">
+<meta property="og:description" content="Mentorías, estrategias reales, herramientas, proveedores y sesiones en vivo para llevar tu tienda al siguiente nivel.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Crect width='38' height='38' rx='10' fill='%23103D28'/%3E%3Cpath d='M9 10h6l4 12 4-12h6l-7.5 19h-5Z' fill='%2300E676'/%3E%3C/svg%3E">
+<title>VASECOM — Comunidad de Dropshipping y Crecimiento Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: alineado a la izquierda; hero en dos columnas (titular + guía de envío),
+   franja verde bosque con el manifiesto de herramientas, cierre con Valentina. */
+:root {
+  color-scheme: light;
+  --paper: #F3F7F1;
+  --paper-2: #E6EFE3;
+  --ink: #0F2A1D;
+  --ink-soft: #40584A;
+  --forest: #103D28;
+  --leaf: #0A8F4C;
+  --neon: #00E676;
+  --sun: #FFC83D;
+  --white: #FFFFFF;
+  --line: rgba(15, 42, 29, .16);
+  --line-inv: rgba(243, 247, 241, .2);
+  --display: "Bricolage Grotesque", "Arial Narrow", Arial, sans-serif;
+  --body: "Figtree", "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 6px; }
+.wrap {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: var(--display); line-height: 1.02; margin: 0; text-wrap: balance; letter-spacing: -.02em; }
+h1 { font-size: clamp(2.6rem, 7.2vw, 5.1rem); font-weight: 800; }
+h2 { font-size: clamp(2rem, 4.6vw, 3.1rem); font-weight: 700; }
+h3 { font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.15; }
+p { margin: 0; }
+
+/* Botones */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+  min-height: 52px; padding: .8rem 1.4rem;
+  border-radius: 999px; border: 2px solid transparent;
+  font: 700 1rem/1.1 var(--body); text-decoration: none; cursor: pointer;
+  transition: transform .15s ease, background-color .15s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn svg { width: 1.25em; height: 1.25em; flex: none; }
+.btn-wa { background: var(--neon); color: var(--ink); }
+.btn-wa:hover { background: #2BF08D; }
+.btn-ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
+.btn-light { background: var(--paper); color: var(--ink); }
+.btn-small { min-height: 44px; padding: .55rem 1.05rem; font-size: .95rem; }
+
+/* Cabecera */
+.top { padding-block: 18px; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; font: 800 1.45rem/1 var(--display); letter-spacing: .01em; }
+.brand-mark { width: 38px; height: 38px; flex: none; }
+.nav { display: flex; align-items: center; gap: 1.6rem; flex-wrap: wrap; }
+.nav a:not(.btn) { text-decoration: none; font-weight: 600; font-size: .98rem; }
+.nav a:not(.btn):hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
+
+/* Hero */
+.hero { padding-block: clamp(28px, 5vw, 64px) clamp(48px, 7vw, 96px); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero-copy { display: flex; flex-direction: column; gap: 1.5rem; min-width: 0; }
+.hero-copy .lead { font-size: clamp(1.1rem, 1.6vw, 1.3rem); color: var(--ink-soft); max-width: 34em; }
+.mark { background: linear-gradient(transparent 62%, var(--neon) 62% 92%, transparent 92%); }
+.cta-row { display: flex; flex-wrap: wrap; gap: .8rem; }
+.fine { font-size: .95rem; color: var(--ink-soft); }
+
+/* Guía de envío (el detalle propio del oficio) */
+.guia-holder { min-width: 0; position: relative; padding: 14px 6px 6px; }
+.guia {
+  position: relative; background: var(--white); color: #111;
+  border: 2px solid #111; border-radius: 6px;
+  transform: rotate(2.2deg);
+  box-shadow: 10px 12px 0 var(--forest);
+  font-family: var(--mono); font-size: .86rem; line-height: 1.35;
+}
+.guia::before {
+  content: ""; position: absolute; left: 50%; top: -15px; width: 120px; height: 30px;
+  transform: translateX(-50%) rotate(-3deg);
+  background: rgba(214, 180, 120, .78); border-left: 1px dashed rgba(0,0,0,.25); border-right: 1px dashed rgba(0,0,0,.25);
+}
+.guia-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 2px solid #111; }
+.guia-head strong { font: 800 1.25rem/1 var(--display); letter-spacing: .02em; }
+.sticker { background: var(--sun); color: #111; font-weight: 700; padding: .3rem .6rem; border-radius: 4px; font-size: .78rem; white-space: nowrap; }
+.guia-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.guia-cell { padding: 11px 16px; border-bottom: 1px solid #111; min-width: 0; }
+.guia-cell:nth-child(odd) { border-right: 1px solid #111; }
+.guia-cell.full { grid-column: 1 / -1; border-right: 0; }
+.guia-cell small { display: block; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: #555; margin-bottom: 2px; }
+.guia-cell b { font: 700 1.02rem/1.25 var(--body); color: #111; display: block; }
+.guia-cell b.big { font: 800 1.9rem/1 var(--display); }
+.guia-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; padding: 14px 16px; }
+.barcode {
+  flex: 1; height: 54px; min-width: 0;
+  background: repeating-linear-gradient(90deg, #111 0 3px, transparent 3px 5px, #111 5px 6px, transparent 6px 10px, #111 10px 14px, transparent 14px 16px, #111 16px 17px, transparent 17px 20px, #111 20px 22px, transparent 22px 27px);
+}
+.guia-foot span { font-size: .72rem; letter-spacing: .12em; white-space: nowrap; }
+
+/* Qué encuentras */
+.finds { padding-block: clamp(40px, 6vw, 80px); border-top: 1px solid var(--line); }
+.finds .wrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 72px); }
+.finds-intro { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.finds-intro p { color: var(--ink-soft); max-width: 30em; }
+.finds-list { list-style: none; margin: 0; padding: 0; min-width: 0; }
+.finds-list li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 1rem; padding-block: 1.15rem; border-bottom: 1px solid var(--line); align-items: start; }
+.finds-list li:first-child { padding-top: 0; }
+.finds-list svg { width: 36px; height: 36px; color: var(--leaf); margin-top: 2px; }
+.finds-list p { color: var(--ink-soft); margin-top: .25rem; }
+
+/* Herramientas */
+.tools { background: var(--forest); color: var(--paper); padding-block: clamp(48px, 7vw, 96px); }
+.tools-head { display: flex; flex-direction: column; gap: 1rem; margin-bottom: clamp(24px, 4vw, 44px); max-width: 44em; }
+.tools-head p { color: rgba(243, 247, 241, .78); }
+.tool { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: center; padding-block: 1.35rem; border-top: 1px solid var(--line-inv); }
+.tool:last-of-type { border-bottom: 1px solid var(--line-inv); }
+.tool-text { min-width: 0; }
+.tool-text p { color: rgba(243, 247, 241, .78); margin-top: .3rem; max-width: 40em; }
+.tool-actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: flex-end; }
+.code { display: inline-flex; align-items: center; gap: .6rem; margin-top: .7rem; padding: .35rem .4rem .35rem .8rem; border: 1px dashed rgba(243,247,241,.5); border-radius: 8px; font-size: .95rem; }
+.code b { font-family: var(--mono); letter-spacing: .04em; color: var(--sun); user-select: all; }
+.code button { font: 700 .85rem/1 var(--body); padding: .5rem .7rem; border-radius: 6px; border: 0; background: var(--paper); color: var(--ink); cursor: pointer; }
+.tools-note { margin-top: 1.6rem; font-size: .95rem; color: rgba(243, 247, 241, .7); max-width: 46em; }
+
+/* Valentina */
+.lead-sec { padding-block: clamp(48px, 7vw, 96px); }
+.lead-sec .wrap { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.portrait { position: relative; max-width: 340px; }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px 28px 28px 6px; position: relative; }
+.portrait::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; background: var(--neon); border-radius: 28px 28px 28px 6px; }
+.lead-copy { display: flex; flex-direction: column; gap: 1.1rem; min-width: 0; }
+.lead-copy .role { font-weight: 600; color: var(--leaf); }
+.lead-copy p.bio { color: var(--ink-soft); max-width: 36em; font-size: 1.08rem; }
+
+/* Cierre */
+.close { background: var(--neon); color: var(--ink); padding-block: clamp(40px, 6vw, 72px); }
+.close .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; flex-wrap: wrap; }
+.close h2 { max-width: 14em; }
+.btn-dark { background: var(--ink); color: var(--paper); }
+
+footer { padding-block: 28px; font-size: .95rem; color: var(--ink-soft); }
+footer .wrap { display: flex; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; align-items: center; }
+footer nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+footer a { font-weight: 600; color: var(--ink); text-underline-offset: 4px; }
+
+@media (max-width: 860px) {
+  .hero .wrap, .finds .wrap, .lead-sec .wrap { grid-template-columns: minmax(0, 1fr); }
+  .guia-holder { max-width: 420px; padding-right: 16px; }
+  .nav a:not(.btn) { display: none; }
+  .tool { grid-template-columns: minmax(0, 1fr); }
+  .tool-actions { justify-content: flex-start; }
+  .cta-row .btn { flex: 1 1 100%; }
+  .close .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+</style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <img src="NUEVO LOGO.png" alt="VASECOM" class="logo-img">
-                <span class="logo-text">VASECOM</span>
-            </div>
-            <div class="nav-menu" id="nav-menu">
-                <a href="#inicio" class="nav-link">Inicio</a>
-                <a href="#servicios" class="nav-link">Servicios</a>
-                <a href="#resultados" class="nav-link">Resultados</a>
-                <a href="#historia" class="nav-link">Historia</a>
-                <a href="#equipo" class="nav-link">Equipo</a>
-                <a href="#canales" class="nav-link">Canales</a>
-                <a href="#contacto" class="nav-link">Contacto</a>
-            </div>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800Zm-3.500 4.300c-.2 0-.5 0-.7.300-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300 2.400 1 2.900.800 3.400.700.500 0 1.700-.700 1.900-1.400.2-.700.2-1.200.2-1.400-.1-.100-.3-.200-.6-.400l-2-.9c-.3-.1-.5-.2-.7.1l-.9 1.100c-.2.200-.3.200-.6.100-.3-.200-1.200-.500-2.300-1.400-.8-.800-1.400-1.700-1.600-2-.2-.300 0-.500.1-.600l.5-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.200c-.2-.5-.4-.5-.6-.5h-.6Z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="12" r="5"/><path d="M3 30c0-6 4.500-9.500 10-9.500S23 24 23 30"/><circle cx="26" cy="13.500" r="4"/><path d="M26.500 21c4 .400 6.500 3.500 6.500 8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h26v18H16l-7 6v-6H5Z"/><path d="M11 14h14M11 19.500h9"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v26h26"/><path d="m10 24 6-7 5 4 9-11"/><path d="M24 10h6v6"/></symbol>
+  <symbol id="i-box" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 4 31 10.500v15L18 32 5 25.500v-15Z"/><path d="M5 10.500 18 17l13-6.500M18 17v15M11.500 7.300l13 6.500"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="VASECOM, inicio">
+      <svg class="brand-mark" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#103D28"/><path d="M9 10h6l4 12 4-12h6l-7.500 19h-5Z" fill="#00E676"/></svg>
+      VASECOM
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#comunidad">Comunidad</a>
+      <a href="#herramientas">Herramientas</a>
+      <a href="#valentina">Valentina</a>
+      <a class="btn btn-wa btn-small" href="https://chat.whatsapp.com/KXM2nqIk9dUJyI9sAsaYD0" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Unirme</a>
     </nav>
+  </div>
+</header>
 
-    <!-- Hero Section -->
-    <main>
-        <section id="inicio" class="hero" itemscope itemtype="https://schema.org/WebPageElement">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <h1 class="hero-title animate-fade-up" itemprop="headline">
-                        <span class="highlight">TRANSFORMAMOS</span> TU VISIÓN,
-                        <br>
-                        <span class="highlight">POTENCIAMOS</span> TU ÉXITO
-                    </h1>
-                    <p class="hero-subtitle animate-fade-up delay-1" itemprop="description">
-                        Líderes en transformación digital y e-commerce para Latinoamérica. Mentorías personalizadas, automatización de negocios y desarrollo full-stack que generan +300% ROI
-                    </p>
-                <div class="hero-buttons animate-fade-up delay-2">
-                    <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20comenzar%20mi%20transformación%20digital" class="btn btn-primary">
-                        <i class="fab fa-whatsapp"></i>
-                        Comenzar Ahora
-                    </a>
-                    <button onclick="openBookingModal()" class="btn btn-secondary">
-                        <i class="fas fa-calendar-alt"></i>
-                        Agendar Reunión
-                    </button>
-                </div>
-            </div>
-            
-            <!-- Floating cards moved to bottom on mobile -->
-            <div class="floating-cards">
-                <div class="floating-card card-1">
-                    <i class="fas fa-chart-line"></i>
-                    <span>+300% ROI</span>
-                </div>
-                <div class="floating-card card-2">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span>E-commerce</span>
-                </div>
-                <div class="floating-card card-3">
-                    <i class="fas fa-rocket"></i>
-                    <span>Automatización</span>
-                </div>
-                <div class="floating-card card-4">
-                    <i class="fas fa-users"></i>
-                    <span>Mentorías</span>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="floating-elements">
-                    <div class="floating-card card-1">
-                        <i class="fas fa-chart-line"></i>
-                        <span>+300% ROI</span>
-                    </div>
-                    <div class="floating-card card-2">
-                        <i class="fas fa-shopping-cart"></i>
-                        <span>E-commerce</span>
-                    </div>
-                    <div class="floating-card card-3">
-                        <i class="fas fa-rocket"></i>
-                        <span>Automatización</span>
-                    </div>
-                    <div class="floating-card card-4">
-                        <i class="fas fa-users"></i>
-                        <span>Mentorías</span>
-                    </div>
-                </div>
-            </div>
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1>Tu tienda de dropshipping crece más rápido <span class="mark">en equipo</span></h1>
+        <p class="lead">VASECOM es la comunidad donde emprendedores digitales aprenden a vender, automatizan sus procesos y se apoyan entre sí. Mentorías, estrategias reales, proveedores y sesiones en vivo.</p>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="https://chat.whatsapp.com/KXM2nqIk9dUJyI9sAsaYD0" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Unirme al grupo de WhatsApp</a>
+          <a class="btn btn-ghost" href="#herramientas">Ver herramientas</a>
         </div>
-        <div class="hero-scroll">
-            <div class="scroll-indicator">
-                <span>Descubre más</span>
-                <i class="fas fa-chevron-down"></i>
-            </div>
+        <p class="fine">Colombia, Argentina y Ecuador. Entras, te presentas y empiezas.</p>
+      </div>
+
+      <div class="guia-holder" aria-label="Guía de envío de VASECOM">
+        <div class="guia">
+          <div class="guia-head"><strong>VASECOM</strong><span class="sticker">CONTRAENTREGA</span></div>
+          <div class="guia-grid">
+            <div class="guia-cell"><small>Remitente</small><b>Comunidad VASECOM</b></div>
+            <div class="guia-cell"><small>Destinatario</small><b>Tú y tu tienda</b></div>
+            <div class="guia-cell full"><small>Contenido declarado</small><b>Mentorías, proveedores, herramientas y sesiones en vivo</b></div>
+            <div class="guia-cell"><small>Destino</small><b>Tu próxima venta</b></div>
+            <div class="guia-cell"><small>Cobertura</small><b>CO · AR · EC</b></div>
+          </div>
+          <div class="guia-foot"><div class="barcode" aria-hidden="true"></div><span>VSC-2026</span></div>
         </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="servicios" class="services">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Nuestros Servicios</h2>
-                <p class="section-subtitle">Soluciones integrales para impulsar tu negocio digital</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card animate-card floating-card">
-                    <div class="service-icon">
-                        <i class="fas fa-user-tie"></i>
-                    </div>
-                    <h3>Asesorías Especializadas</h3>
-                    <p>Consultoría estratégica personalizada para optimizar tu modelo de negocio y maximizar resultados</p>
-                    <div class="service-actions">
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20información%20sobre%20asesorías" class="service-link">
-                            <i class="fab fa-whatsapp"></i>
-                            WhatsApp
-                        </a>
-                        <button onclick="openCalendarModal('asesoria')" class="service-link calendar-btn">
-                            <i class="fas fa-calendar-alt"></i>
-                            Agendar
-                        </button>
-                    </div>
-                </div>
-                <div class="service-card animate-card floating-card">
-                    <div class="service-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h3>Mentorías Ejecutivas</h3>
-                    <p>Acompañamiento personalizado para desarrollar habilidades de liderazgo y gestión empresarial</p>
-                    <div class="service-actions">
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20me%20interesa%20una%20mentoría" class="service-link">
-                            <i class="fab fa-whatsapp"></i>
-                            WhatsApp
-                        </a>
-                        <button onclick="openCalendarModal('mentoria')" class="service-link calendar-btn">
-                            <i class="fas fa-calendar-alt"></i>
-                            Agendar
-                        </button>
-                    </div>
-                </div>
-                <div class="service-card animate-card floating-card">
-                    <div class="service-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3>Sociedades Estratégicas</h3>
-                    <p>Formación de alianzas comerciales que potencien el crecimiento mutuo y la expansión de mercado</p>
-                    <div class="service-actions">
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20explorar%20una%20sociedad" class="service-link">
-                            <i class="fab fa-whatsapp"></i>
-                            WhatsApp
-                        </a>
-                        <button onclick="openCalendarModal('sociedad')" class="service-link calendar-btn">
-                            <i class="fas fa-calendar-alt"></i>
-                            Agendar
-                        </button>
-                    </div>
-                </div>
-                <div class="service-card animate-card floating-card">
-                    <div class="service-icon">
-                        <i class="fas fa-chart-pie"></i>
-                    </div>
-                    <h3>Inversionistas</h3>
-                    <p>Conectamos tu proyecto con inversionistas estratégicos para acelerar tu crecimiento empresarial</p>
-                    <div class="service-actions">
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20busco%20inversionistas" class="service-link">
-                            <i class="fab fa-whatsapp"></i>
-                            WhatsApp
-                        </a>
-                        <button onclick="openCalendarModal('inversion')" class="service-link calendar-btn">
-                            <i class="fas fa-calendar-alt"></i>
-                            Agendar
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Results Section -->
-    <section id="resultados" class="results">
-        <div class="container">
-            <div class="results-content">
-                <div class="results-text">
-                    <h2 class="section-title">Resultados que Hablan por Sí Solos</h2>
-                    <p class="section-subtitle">Nuestro compromiso con la excelencia se refleja en el éxito de nuestros clientes</p>
-                    <div class="results-features">
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Estrategias probadas y efectivas</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Acompañamiento personalizado 24/7</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Resultados medibles y escalables</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Tecnología de vanguardia</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="results-stats">
-                    <div class="stat-card">
-                        <div class="stat-number" data-target="300">0</div>
-                        <div class="stat-label">% Incremento ROI</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number" data-target="500">0</div>
-                        <div class="stat-label">+ Clientes Satisfechos</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number" data-target="95">0</div>
-                        <div class="stat-label">% Tasa de Éxito</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number" data-target="48">0</div>
-                        <div class="stat-label">Meses de Experiencia</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Nuestra Historia Section -->
-    <section class="our-story" id="historia">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Nuestra Historia</h2>
-                <p class="section-subtitle">Una historia de amor, sueños compartidos y la pasión por transformar negocios digitales</p>
-            </div>
-            
-            <div class="story-content">
-                <div class="story-timeline">
-                    <div class="timeline-item animate-card">
-                        <div class="timeline-icon">💕</div>
-                        <div class="timeline-content">
-                            <h3>El Comienzo: Amor y Sueños</h3>
-                            <p>Todo comenzó con una pareja enamorada que compartía algo más que amor: <strong>la pasión por crear algo extraordinario juntos</strong>. Sebastian, ingeniero con visión tecnológica, y Valentina, administradora de empresas con mente estratégica, descubrieron que sus talentos se complementaban perfectamente.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="timeline-item animate-card">
-                        <div class="timeline-icon">🚀</div>
-                        <div class="timeline-content">
-                            <h3>La Visión: Complementos Perfectos</h3>
-                            <p>Él dominaba la tecnología, el desarrollo y la innovación digital. Ella entendía los números, la estrategia y la gestión empresarial. Juntos vieron una oportunidad: <strong>ayudar a otros emprendedores a construir negocios digitales rentables y escalables</strong>.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="timeline-item animate-card">
-                        <div class="timeline-icon">💡</div>
-                        <div class="timeline-content">
-                            <h3>El Modelo: Digital y Escalable</h3>
-                            <p>Con ganas de crecer y la determinación de dos corazones unidos, estructuraron un modelo de negocio único: <strong>combinar la excelencia técnica con la estrategia financiera</strong> para crear soluciones digitales que realmente transforman vidas y empresas.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="timeline-item animate-card">
-                        <div class="timeline-icon">❤️</div>
-                        <div class="timeline-content">
-                            <h3>El Propósito: Humanos Ayudando Humanos</h3>
-                            <p>Más allá de los números y la tecnología, VASECOM nació del deseo genuino de <strong>ayudar a la gente a alcanzar sus sueños empresariales</strong>. Porque creemos que detrás de cada negocio hay personas con historias, sueños y familias que merecen prosperar.</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="story-cta">
-                    <div class="love-business-card">
-                        <div class="card-header">
-                            <div class="founders-avatars">
-                                <img src="sebas.jpg" alt="Sebastian Ayala" class="founder-mini-avatar">
-                                <img src="valen.jpg" alt="Valentina Rios" class="founder-mini-avatar">
-                            </div>
-                            <h3>Amor + Negocios = VASECOM</h3>
-                        </div>
-                        <p>Cuando el amor se encuentra con la ambición empresarial, nacen proyectos que trascienden. Nuestra historia es la prueba de que <strong>los sueños compartidos se vuelven realidad</strong>.</p>
-                        <div class="story-actions">
-                            <a href="https://wa.me/573107736703?text=Hola%20Sebastian%20y%20Valentina,%20me%20encanta%20su%20historia%20y%20quiero%20ser%20parte%20de%20ella" class="btn btn-primary">
-                                <i class="fas fa-heart"></i>
-                                Únete a Nuestra Historia
-                            </a>
-                            <button onclick="openBookingModal()" class="btn btn-secondary">
-                                <i class="fas fa-coffee"></i>
-                                Conozcámonos
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Leadership Team Section -->
-    <section id="equipo" class="leadership">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Nuestro Equipo Directivo</h2>
-                <p class="section-subtitle">Los visionarios que impulsan el éxito de VASECOM</p>
-            </div>
-            
-            <!-- Founders Section -->
-            <div class="founders-section">
-                <h3 class="founders-title">Fundadores</h3>
-                <div class="founders-grid">
-                    <div class="leader-card founder-card ceo-card animate-card">
-                        <div class="founder-badge">
-                            <i class="fas fa-star"></i>
-                            <span>FUNDADOR</span>
-                        </div>
-                        <div class="leader-avatar">
-                            <img src="sebas.jpg" alt="Sebastian Ayala" class="avatar-img">
-                            <div class="avatar-overlay">
-                                <i class="fas fa-crown"></i>
-                            </div>
-                        </div>
-                        <div class="leader-info">
-                            <h3>Sebastian Ayala</h3>
-                            <h4>CEO & Fundador | Full Stack Developer</h4>
-                            <p>Programador Full Stack especializado en negocios digitales. Visionario estratégico que combina desarrollo tecnológico avanzado con estrategias empresariales para transformar ideas en soluciones digitales exitosas.</p>
-                            <div class="leader-skills">
-                                <span class="skill-tag">Full Stack Development</span>
-                                <span class="skill-tag">Negocios Digitales</span>
-                                <span class="skill-tag">E-commerce</span>
-                                <span class="skill-tag">Estrategia Tech</span>
-                            </div>
-                            <div class="leader-contact">
-                                <a href="https://wa.me/573107736703?text=Hola%20Sebastian,%20me%20gustaría%20hablar%20contigo%20sobre%20VASECOM" class="contact-leader">
-                                    <i class="fab fa-whatsapp"></i>
-                                    Contactar Fundador
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="leader-card founder-card cofounder-card animate-card">
-                        <div class="founder-badge">
-                            <i class="fas fa-star"></i>
-                            <span>FUNDADORA</span>
-                        </div>
-                        <div class="leader-avatar">
-                            <img src="valen.jpg" alt="Valentina Rios" class="avatar-img">
-                            <div class="avatar-overlay">
-                                <i class="fas fa-gem"></i>
-                            </div>
-                        </div>
-                        <div class="leader-info">
-                            <h3>Valentina Rios</h3>
-                            <h4>Directora Financiera & Co-fundadora</h4>
-                            <p>Estratega financiera y visionaria de negocios, arquitecta del crecimiento económico y la expansión financiera de VASECOM.</p>
-                            <div class="leader-contact">
-                                <a href="https://wa.me/573123168898?text=Hola%20Valentina,%20me%20gustaría%20hablar%20contigo%20sobre%20VASECOM" class="contact-leader">
-                                    <i class="fab fa-whatsapp"></i>
-                                    Contactar Fundadora
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Team Section -->
-            <div class="team-section">
-                <h3 class="team-title">Equipo Ejecutivo</h3>
-                <div class="team-grid">
-                    <div class="leader-card team-card animate-card">
-                        <div class="leader-avatar team-avatar">
-                            <img src="jey.jpg" alt="Jeission Ayala" class="avatar-img">
-                            <div class="avatar-overlay">
-                                <i class="fas fa-shipping-fast"></i>
-                            </div>
-                        </div>
-                        <div class="leader-info">
-                            <h3>Jeission Ayala</h3>
-                            <h4>Director de Operaciones</h4>
-                            <p>Especialista en logística avanzada y automatización inteligente, optimiza procesos para maximizar la eficiencia operacional.</p>
-                            <div class="leader-skills">
-                                <span class="skill-tag">Logística</span>
-                                <span class="skill-tag">Automatización</span>
-                                <span class="skill-tag">Procesos</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="leader-card team-card animate-card">
-                        <div class="leader-avatar team-avatar">
-                            <img src="dani.jpg" alt="Daniela Posada" class="avatar-img">
-                            <div class="avatar-overlay">
-                                <i class="fas fa-palette"></i>
-                            </div>
-                        </div>
-                        <div class="leader-info">
-                            <h3>Daniela Posada</h3>
-                            <h4>Directora Creativa</h4>
-                            <p>Experta en branding estratégico y experiencia digital, crea identidades visuales memorables que conectan y convierten.</p>
-                            <div class="leader-skills">
-                                <span class="skill-tag">Branding</span>
-                                <span class="skill-tag">Diseño UX/UI</span>
-                                <span class="skill-tag">Marketing Visual</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="leadership-cta">
-                <div class="cta-content">
-                    <h3>¿Listo para trabajar con los mejores?</h3>
-                    <p>Nuestro equipo directivo está disponible para proyectos estratégicos de alto impacto</p>
-                    <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20una%20consulta%20estratégica%20con%20su%20equipo%20directivo" class="btn btn-primary btn-large">
-                        <i class="fas fa-handshake"></i>
-                        Consulta Estratégica
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Channels Section -->
-    <section id="canales" class="channels">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Canales de Venta Optimizados</h2>
-                <p class="section-subtitle">Maximiza tu alcance con nuestras plataformas integradas</p>
-            </div>
-            <div class="channels-grid">
-                <div class="channel-card whatsapp-card animate-card floating-card">
-                    <div class="channel-icon">
-                        <i class="fab fa-whatsapp"></i>
-                    </div>
-                    <h3>WhatsApp Business</h3>
-                    <p>Venta directa y personalizada con automatización inteligente para maximizar conversiones</p>
-                    <ul class="channel-features">
-                        <li>Catálogo digital integrado</li>
-                        <li>Respuestas automatizadas</li>
-                        <li>Seguimiento de pedidos</li>
-                        <li>Atención personalizada 24/7</li>
-                    </ul>
-                    <div class="channel-cta">
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20información%20sobre%20WhatsApp%20Business" class="btn btn-primary btn-small">
-                            Conocer Más
-                        </a>
-                    </div>
-                </div>
-                <div class="channel-card shopify-card animate-card floating-card">
-                    <div class="channel-icon">
-                        <i class="fab fa-shopify"></i>
-                    </div>
-                    <h3>Shopify Plus</h3>
-                    <p>Tienda online profesional con diseño premium y funcionalidades avanzadas de e-commerce</p>
-                    <ul class="channel-features">
-                        <li>Diseño responsive premium</li>
-                        <li>Integración con redes sociales</li>
-                        <li>Analytics avanzado</li>
-                        <li>Múltiples métodos de pago</li>
-                    </ul>
-                    <div class="channel-cta">
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20información%20sobre%20Shopify%20Plus" class="btn btn-primary btn-small">
-                            Conocer Más
-                        </a>
-                    </div>
-                </div>
-                <div class="channel-card automation-card animate-card floating-card">
-                    <div class="channel-icon">
-                        <i class="fas fa-cogs"></i>
-                    </div>
-                    <h3>Automatizaciones</h3>
-                    <p>Sistemas inteligentes que optimizan procesos y aumentan la eficiencia operacional</p>
-                    <ul class="channel-features">
-                        <li>Email marketing automatizado</li>
-                        <li>Gestión de inventario</li>
-                        <li>CRM integrado</li>
-                        <li>Reportes automáticos</li>
-                    </ul>
-                    <div class="channel-cta">
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20información%20sobre%20automatizaciones" class="btn btn-primary btn-small">
-                            Conocer Más
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contacto" class="contact">
-        <div class="container">
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h2 class="section-title">¿Listo para Transformar tu Negocio?</h2>
-                    <p class="section-subtitle">Conecta con nosotros y comienza tu camino hacia el éxito digital</p>
-                    <div class="contact-methods">
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20información%20sobre%20asesorías" class="contact-method whatsapp-contact">
-                            <div class="method-icon">
-                                <i class="fab fa-whatsapp"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>Asesorías WhatsApp</h4>
-                                <p>Consulta inmediata y personalizada</p>
-                            </div>
-                        </a>
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20me%20interesa%20una%20mentoría" class="contact-method whatsapp-contact">
-                            <div class="method-icon">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>Mentorías</h4>
-                                <p>Desarrollo empresarial especializado</p>
-                            </div>
-                        </a>
-                        <div class="contact-method calendar-contact" onclick="openCalendarModal()">
-                            <div class="method-icon">
-                                <i class="fas fa-calendar-alt"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>Programar Reunión</h4>
-                                <p>Agenda una cita personalizada</p>
-                            </div>
-                        </div>
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20explorar%20una%20sociedad" class="contact-method whatsapp-contact">
-                            <div class="method-icon">
-                                <i class="fas fa-handshake"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>Sociedades</h4>
-                                <p>Alianzas estratégicas de crecimiento</p>
-                            </div>
-                        </a>
-                        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20busco%20inversionistas" class="contact-method whatsapp-contact">
-                            <div class="method-icon">
-                                <i class="fas fa-chart-pie"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>Inversionistas</h4>
-                                <p>Financiamiento para tu proyecto</p>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <div class="contact-cta">
-                    <div class="cta-card">
-                        <h3>Impulsa tu Negocio Hoy</h3>
-                        <p>No esperes más para transformar tu visión en realidad</p>
-                        <div class="cta-buttons">
-                            <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20quiero%20comenzar%20mi%20transformación%20digital" class="btn btn-primary btn-large">
-                                <i class="fab fa-whatsapp"></i>
-                                Contactar por WhatsApp
-                            </a>
-                            <button onclick="openCalendarModal()" class="btn btn-secondary btn-large">
-                                <i class="fas fa-calendar-alt"></i>
-                                Programar Reunión
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer" itemscope itemtype="https://schema.org/WPFooter">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <img src="NUEVO LOGO.png" alt="VASECOM" class="footer-logo-img">
-                        <span class="footer-logo-text">VASECOM</span>
-                    </div>
-                    <p class="footer-tagline">Impulsamos tus ideas, conectamos tu futuro</p>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Servicios</h4>
-                        <a href="#servicios">Asesorías</a>
-                        <a href="#servicios">Mentorías</a>
-                        <a href="#servicios">Sociedades</a>
-                        <a href="#servicios">Inversionistas</a>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Canales</h4>
-                        <a href="#canales">WhatsApp Business</a>
-                        <a href="#canales">Shopify Plus</a>
-                        <a href="#canales">Automatizaciones</a>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Contacto</h4>
-                        <a href="https://wa.me/573107736703" class="whatsapp-link">
-                            <i class="fab fa-whatsapp"></i>
-                            WhatsApp
-                        </a>
-                        <a href="https://www.instagram.com/vasecom_22?igsh=MTlsaWJqOHcycWN0Nw%3D%3D&utm_source=qr" target="_blank" class="instagram-link">
-                            <i class="fab fa-instagram"></i>
-                            @vasecom_22
-                        </a>
-                        <button onclick="openBookingModal()" class="calendar-link">
-                            <i class="fas fa-calendar-alt"></i>
-                            Agendar Reunión
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 VASECOM. Todos los derechos reservados.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- WhatsApp Float Button -->
-    <div class="whatsapp-float">
-        <a href="https://wa.me/573107736703?text=Hola%20VASECOM,%20me%20gustaría%20obtener%20más%20información" class="whatsapp-btn">
-            <i class="fab fa-whatsapp"></i>
-        </a>
+      </div>
     </div>
+  </section>
 
-    <!-- Calendar Modal -->
-    <div id="calendarModal" class="modal">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3>Programar Reunión con VASECOM</h3>
-                <span class="close" onclick="closeCalendarModal()">&times;</span>
-            </div>
-            <div class="modal-body">
-                <form id="meetingForm" onsubmit="scheduleMeeting(event)">
-                    <div class="form-group">
-                        <label for="name">Nombre Completo *</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email *</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="phone">Teléfono *</label>
-                        <input type="tel" id="phone" name="phone" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="company">Empresa</label>
-                        <input type="text" id="company" name="company">
-                    </div>
-                    <div class="form-group">
-                        <label for="service">Tipo de Servicio *</label>
-                        <select id="service" name="service" required>
-                            <option value="">Seleccionar servicio</option>
-                            <option value="asesoria">Asesoría Especializada</option>
-                            <option value="mentoria">Mentoría Ejecutiva</option>
-                            <option value="sociedad">Sociedad Estratégica</option>
-                            <option value="inversion">Búsqueda de Inversionistas</option>
-                            <option value="ecommerce">Consultoría E-commerce</option>
-                        </select>
-                    </div>
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="date">Fecha Preferida *</label>
-                            <input type="date" id="date" name="date" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="time">Hora Preferida *</label>
-                            <select id="time" name="time" required>
-                                <option value="">Seleccionar hora</option>
-                                <option value="09:00">9:00 AM</option>
-                                <option value="10:00">10:00 AM</option>
-                                <option value="11:00">11:00 AM</option>
-                                <option value="14:00">2:00 PM</option>
-                                <option value="15:00">3:00 PM</option>
-                                <option value="16:00">4:00 PM</option>
-                                <option value="17:00">5:00 PM</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Mensaje (Opcional)</label>
-                        <textarea id="message" name="message" rows="3" placeholder="Cuéntanos sobre tu proyecto o necesidades específicas..."></textarea>
-                    </div>
-                    <div class="form-actions">
-                        <button type="button" class="btn btn-secondary" onclick="closeCalendarModal()">Cancelar</button>
-                        <button type="submit" class="btn btn-primary">
-                            <i class="fas fa-calendar-plus"></i>
-                            Programar Reunión
-                        </button>
-                    </div>
-                </form>
-            </div>
-        </div>
+  <section class="finds" id="comunidad">
+    <div class="wrap">
+      <div class="finds-intro">
+        <h2>Lo que encuentras adentro</h2>
+        <p>Una comunidad hecha para quienes entienden que se avanza más rápido acompañado que solo.</p>
+      </div>
+      <ul class="finds-list">
+        <li><svg aria-hidden="true"><use href="#i-people"/></svg><div><h3>Otros vendedores como tú</h3><p>Conecta con gente que está montando y escalando su tienda ahora mismo.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#i-chat"/></svg><div><h3>Respuestas a tus dudas</h3><p>Pregunta en el grupo y resuelve en comunidad lo que te tiene frenado.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#i-chart"/></svg><div><h3>Casos reales</h3><p>Estrategias que ya se probaron en tiendas reales, con sus números.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#i-box"/></svg><div><h3>Herramientas y proveedores</h3><p>Los recursos clave para vender más y automatizar tu operación.</p></div></li>
+      </ul>
     </div>
+  </section>
 
-    <!-- Success Modal -->
-    <div id="successModal" class="modal">
-        <div class="modal-content success-modal">
-            <div class="success-icon">
-                <i class="fas fa-check-circle"></i>
-            </div>
-            <h3>¡Reunión Programada!</h3>
-            <p>Hemos recibido tu solicitud de reunión. Te contactaremos pronto para confirmar los detalles.</p>
-            <div class="success-actions">
-                <a href="https://wa.me/573107736703" class="btn btn-primary">
-                    <i class="fab fa-whatsapp"></i>
-                    Contactar por WhatsApp
-                </a>
-                <button onclick="closeSuccessModal()" class="btn btn-secondary">Cerrar</button>
-            </div>
+  <section class="tools" id="herramientas">
+    <div class="wrap">
+      <div class="tools-head">
+        <h2>Las plataformas oficiales de VASECOM</h2>
+        <p>Regístrate con estos enlaces para quedar vinculado a la comunidad y recibir acompañamiento en cada herramienta.</p>
+      </div>
+
+      <div class="tool">
+        <div class="tool-text"><h3>Dropi</h3><p>Proveedores y logística contraentrega para tu tienda. Elige tu país.</p></div>
+        <div class="tool-actions">
+          <a class="btn btn-light btn-small" href="https://app.dropi.co/vasecom" target="_blank" rel="noopener">Colombia</a>
+          <a class="btn btn-light btn-small" href="https://app.dropi.ar/vasecom" target="_blank" rel="noopener">Argentina</a>
+          <a class="btn btn-light btn-small" href="https://app.dropi.ec/vasecom" target="_blank" rel="noopener">Ecuador</a>
         </div>
-    </div>
+      </div>
 
-    <!-- Modern Booking Modal -->
-    <div id="bookingModal" class="booking-modal">
-        <div class="booking-modal-content">
-            <div class="booking-modal-header">
-                <h2>📅 Agenda tu Cita con VASECOM</h2>
-                <button onclick="closeBookingModal()" class="close-booking-btn">&times;</button>
-            </div>
-            <div class="booking-modal-body">
-                <div class="booking-info">
-                    <div class="booking-info-card">
-                        <div class="info-icon">🎯</div>
-                        <h4>Consultoría 100% GRATUITA</h4>
-                        <p>Estrategias de ecommerce y desarrollo full-stack</p>
-                    </div>
-                    <div class="booking-info-card">
-                        <div class="info-icon">📅</div>
-                        <h4>Agenda Inteligente</h4>
-                        <p>Selecciona horario disponible en tiempo real</p>
-                    </div>
-                    <div class="booking-info-card">
-                        <div class="info-icon">⚡</div>
-                        <h4>Confirmación Automática</h4>
-                        <p>Email + WhatsApp + Recordatorios</p>
-                    </div>
-                </div>
+      <div class="tool">
+        <div class="tool-text"><h3>Shopify</h3><p>La plataforma para crear y administrar tu tienda en línea.</p></div>
+        <div class="tool-actions"><a class="btn btn-light btn-small" href="https://shopify.pxf.io/QjZx1M" target="_blank" rel="noopener">Crear mi tienda</a></div>
+      </div>
 
-                <!-- Calendly Embed Widget -->
-                <div class="calendly-container">
-                    <div class="calendly-inline-widget" 
-                         data-url="https://calendly.com/vasecom/consultoria-gratuita" 
-                         style="min-width:320px;height:600px;border-radius:15px;overflow:hidden;">
-                    </div>
-                    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-                </div>
+      <div class="tool">
+        <div class="tool-text"><h3>Ecom-Magic</h3><p>Crea las páginas de tus productos con ayuda de inteligencia artificial.</p></div>
+        <div class="tool-actions"><a class="btn btn-light btn-small" href="https://ecommagic.ai/vasecom" target="_blank" rel="noopener">Registrarme</a></div>
+      </div>
 
-                <div class="calendly-note">
-                    <p><strong>📝 Nota:</strong> Si no puedes ver el calendario, haz clic aquí:</p>
-                    <a href="https://calendly.com/vasecom/consultoria-gratuita" target="_blank" class="calendly-external-link">
-                        🔗 Abrir Calendly en nueva ventana
-                    </a>
-                </div>
+      <div class="tool">
+        <div class="tool-text"><h3>Chatea Pro</h3><p>Automatiza tus ventas y la atención de tus clientes por WhatsApp.</p></div>
+        <div class="tool-actions"><a class="btn btn-light btn-small" href="https://chateapro.app/register/?ref=VASECOM-3YVLW6CT" target="_blank" rel="noopener">Registrarme</a></div>
+      </div>
 
-                    <div class="alternative-contact">
-                        <p>¿Prefieres contacto directo?</p>
-                        <div class="contact-options">
-                            <a href="https://wa.me/573107736703?text=Hola%20Sebastian,%20quiero%20agendar%20una%20cita" target="_blank" class="contact-option sebastian">
-                                <div class="contact-avatar">💻</div>
-                                <div>
-                                    <strong>Sebastian Ayala</strong>
-                                    <span>CEO & Full Stack Developer</span>
-                                </div>
-                            </a>
-                            <a href="https://wa.me/573123168898?text=Hola%20Valentina,%20quiero%20agendar%20una%20cita" target="_blank" class="contact-option valentina">
-                                <div class="contact-avatar">👩‍💼</div>
-                                <div>
-                                    <strong>Valentina Rios</strong>
-                                    <span>Directora Financiera & Co-fundadora</span>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="tool">
+        <div class="tool-text"><h3>Scalboost</h3><p>Entra al club con el acceso de la comunidad.</p></div>
+        <div class="tool-actions"><a class="btn btn-light btn-small" href="https://scalboostclub.com/Vasecom" target="_blank" rel="noopener">Registrarme</a></div>
+      </div>
+
+      <div class="tool">
+        <div class="tool-text">
+          <h3>Dropkiller</h3>
+          <p>Encuentra productos ganadores y revisa los anuncios de la competencia.</p>
+          <span class="code">Código de descuento <b id="codigo">vasecom1</b><button type="button" id="copiar-codigo">Copiar</button></span>
         </div>
-    </div>
+        <div class="tool-actions"><a class="btn btn-light btn-small" href="https://dropkiller.com?fpr=sebastian50" target="_blank" rel="noopener">Registrarme</a></div>
+      </div>
 
-    <!-- Custom Cursor -->
-    <div class="custom-cursor"></div>
-    
-    <!-- Holographic Elements -->
-    <div class="holographic-overlay"></div>
-    
-    <script src="script.js"></script>
-    <!-- Google Calendar config removed - Using Calendly instead! -->
-    
-    <!-- Calendly handles all scheduling automatically - No complex scripts needed! -->
+      <div class="tool">
+        <div class="tool-text"><h3>Dropilyzer</h3><p>Analiza la rentabilidad real de tu tienda: costos, tasa de entrega y utilidades, para decidir con datos.</p></div>
+        <div class="tool-actions"><a class="btn btn-light btn-small" href="https://dropilyzer.com/c/vasecom" target="_blank" rel="noopener">Analizar mi tienda</a></div>
+      </div>
+
+      <p class="tools-note">Son enlaces de referido: al registrarte con ellos apoyas a la comunidad sin pagar nada adicional.</p>
+    </div>
+  </section>
+
+  <section class="lead-sec" id="valentina">
+    <div class="wrap">
+      <div class="portrait"><img src="valentina.jpg" alt="Valentina Rios, fundadora de VASECOM" width="688" height="860"></div>
+      <div class="lead-copy">
+        <h2>Valentina Rios</h2>
+        <p class="role">Fundadora y directora de VASECOM</p>
+        <p class="bio">Lidera la comunidad, las mentorías y las sesiones en vivo. Vende por dropshipping contraentrega y comparte lo que le funciona en sus propias tiendas: productos, publicidad, costos y automatización.</p>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="https://wa.me/573123168898?text=Hola%20Valentina%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20VASECOM" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Escribirle a Valentina</a>
+        </div>
+        <p class="fine">WhatsApp: +57 312 316 8898</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="wrap">
+      <h2>Únete, participa y empieza a construir tu tienda</h2>
+      <a class="btn btn-dark" href="https://chat.whatsapp.com/KXM2nqIk9dUJyI9sAsaYD0" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Unirme al grupo de WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 VASECOM S.A.S.</span>
+    <nav aria-label="Enlaces">
+      <a href="https://chat.whatsapp.com/KXM2nqIk9dUJyI9sAsaYD0" target="_blank" rel="noopener">Comunidad</a>
+      <a href="https://www.instagram.com/vasecom_22" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/573123168898" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById('copiar-codigo');
+  var code = document.getElementById('codigo');
+  if (!btn || !code) return;
+  btn.addEventListener('click', function () {
+    var done = function () { btn.textContent = 'Copiado'; setTimeout(function () { btn.textContent = 'Copiar'; }, 1800); };
+    var fallback = function () {
+      var r = document.createRange(); r.selectNodeContents(code);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Seleccionado';
+    };
+    try { navigator.clipboard.writeText(code.textContent).then(done, fallback); } catch (e) { fallback(); }
+  });
+})();
+</script>
 </body>
 </html>
