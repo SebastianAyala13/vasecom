@@ -25,7 +25,7 @@
 
   // Aparición al hacer scroll
   if (!reduce && hasIO) {
-    var sel = '.sec-head, .steps li, .topic, .real-intro, .real-cols > div, .tool, .tools-note, .portrait, .lead-copy, .faq h2, .faq details, .guide-card, .close h2, .close .btn, .stat, .chart, .ia-row, .money-copy, .ticket, .src';
+    var sel = '.sec-head, .steps li, .topic, .real-intro, .real-cols > div, .tool, .tools-note, .portrait, .lead-copy, .faq h2, .faq details, .guide-card, .close h2, .close .btn, .stat, .chart, .ia-row, .money-copy, .ticket, .src, .ms-photo, .ms-copy, .ms-stat, .ms-why';
     var els = [].slice.call(d.querySelectorAll(sel)), vh = window.innerHeight;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
@@ -51,7 +51,7 @@
         var t0 = performance.now(), dur = 1400;
         (function step(t) {
           var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
-          el.textContent = pre + fmt(target * e, dec);
+          el.textContent = pre + fmt(target * e, dec) + (el.getAttribute('data-suffix') || '');
           if (p < 1) requestAnimationFrame(step);
         })(t0);
       });
